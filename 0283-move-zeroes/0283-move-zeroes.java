@@ -1,17 +1,17 @@
-// Optimal
-
 class Solution {
     public void moveZeroes(int[] nums) {
-        int k=0;
-        for(int i=0;i<nums.length;i++){
-            if(nums[i] != 0){
-                int temp=nums[k];
-                nums[k]=nums[i];
-                nums[i]=temp;
+        int k = 0; // k is used for finding non-zero element's index
 
-                k++;
+        for(int i = 0; i < nums.length; i++){
+            if(nums[i] != 0){
+                // swap nums[i] & nums[k]
+                int temp = nums[k];
+                nums[k] = nums[i];
+                nums[i] = temp;
+
+                k ++;
             }
-            // else do not swap
+            // Else do not swap
         }
     }
 }
